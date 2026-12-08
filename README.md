@@ -20,6 +20,6 @@ Save codes are self-contained compressed snapshots of the current game state. Th
 
 ## Current scope
 
-The twenty-mission campaign is implemented as the first full playable story arc. The current build has six selectable vehicle types, traffic that follows road lanes and responds to traffic signals, a handful of enterable interiors, short interactive career tasks, one furniture purchase and placement, and simple daily NPC schedules. Separate owned vehicle slots, long-form career progression, deeper relationship arcs, additional interior layouts, a backend account system, and full authored music are not included yet.
+The twenty-mission campaign is implemented as the first full playable story arc. The current build has six selectable vehicle types, traffic that follows road lanes and responds to traffic signals, daily NPC schedules, a 20-mission choice-driven campaign, repeatable career tasks with pay and experience, and portable save-code restore. Home furnishing and the set of interior layouts are still small. Separate persistent vehicle slots, deeper relationship arcs, a backend account service, and a full authored soundtrack remain future work.
 
 City artwork is drawn at runtime in Canvas and CSS; Google Fonts are an optional network-loaded enhancement. The game remains playable without the font service.
