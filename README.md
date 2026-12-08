@@ -5,10 +5,12 @@
 ## Play
 
 - **WASD / arrow keys:** walk or drive
-- **Shift:** run
-- **E:** interact with a neighbor, enter a building, or get in your car
+- **Shift:** run on foot
+- **W / S:** accelerate / reverse when driving
+- **A / D:** steer when driving
+- **E:** interact with a neighbor, enter a building, or get in a vehicle
 - **Esc / pause button:** pause
-- **Phone:** open the journal and city shortcuts
+- **Phone:** open the journal, map, career information, messages, and garage
 
 Explore Westward Bay and play through a 20-mission story with relationship choices, a neighborhood project, career selection, interactive work tasks, deliveries, home furnishing, and an ending shaped by the decisions you made. Progress is compressed into a portable save code. The game does not store progress in browser storage; copy the code and paste it on any device to resume.
 
@@ -18,6 +20,6 @@ Save codes are self-contained compressed snapshots of the current game state. Th
 
 ## Current scope
 
-The twenty-mission campaign is implemented as the first full playable story arc. The current build has one player car, ambient traffic, a handful of enterable interiors, short interactive career tasks, a small furniture inventory, and simplified NPC routines. Buses and other driveable vehicles, long-form career progression, deeper relationship arcs, a backend account system, and sound are not included yet.
+The twenty-mission campaign is implemented as the first full playable story arc. The current build has six selectable vehicle types, traffic that follows road lanes and responds to traffic signals, a handful of enterable interiors, short interactive career tasks, one furniture purchase and placement, and simple daily NPC schedules. Separate owned vehicle slots, long-form career progression, deeper relationship arcs, additional interior layouts, a backend account system, and full authored music are not included yet.
 
 City artwork is drawn at runtime in Canvas and CSS; Google Fonts are an optional network-loaded enhancement. The game remains playable without the font service.
