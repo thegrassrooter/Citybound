@@ -10,9 +10,9 @@
 - **A / D:** steer when driving
 - **E:** interact with a neighbor, enter a building, or get in a vehicle
 - **Esc / pause button:** pause
-- **Phone:** open the journal, map, contacts, messages, calendar, career information, and garage
+- **Phone:** open the journal, map, contacts, messages, calendar, banking, career information, and garage
 
-Explore Westward Bay and play through a 20-mission story with relationship choices, a neighborhood project, career selection, interactive work tasks, deliveries, home furnishing, and an ending shaped by the decisions you made. Progress is compressed into a portable save code. The game does not store progress in browser storage; copy the code and paste it on any device to resume.
+Explore Westward Bay and play through a 20-mission story with relationship choices, a neighborhood project, career selection, interactive work tasks, deliveries, home furnishing, direct-deposit pay, and an ending shaped by the decisions you made. Progress is compressed into a portable save code. The game does not store progress in browser storage; copy the code and paste it on any device to resume.
 
 ## Save codes
 
@@ -20,6 +20,6 @@ Save codes are self-contained compressed snapshots of the current game state. Th
 
 ## Current scope
 
-The twenty-mission campaign is implemented as the first full playable story arc. The current build has six selectable vehicle types, traffic on horizontal and vertical road lanes that responds to opposing intersection signals, daily NPC schedules, a 20-mission choice-driven campaign, repeatable career tasks with pay and experience, two optional multi-stop errands, a contacts/messages/calendar phone, and a saved day-and-night cycle with street lighting that follows the in-game clock. The Corner Market catalog stays open after the story mission; four home items can be bought and arranged at the Apartment 8 design table, and community and waterfront choices change the city artwork. Save-code validation rejects malformed or out-of-bounds data, and compressed input is size-limited. Home furnishing and the set of interior layouts are still small. Separate persistent vehicle slots, deeper relationship arcs, a backend account service, and a full authored soundtrack remain future work.
+The twenty-mission campaign is implemented as the first full playable story arc. The current build has a wallet and bank account with transfers and daily rent, six selectable vehicle types, traffic on horizontal and vertical road lanes that responds to opposing intersection signals, daily NPC schedules, a 20-mission choice-driven campaign, repeatable career tasks with pay and experience, two optional multi-stop errands, a contacts/messages/calendar phone, and a saved day-and-night cycle with street lighting that follows the in-game clock. The Corner Market catalog stays open after the story mission; four home items can be bought and arranged at the Apartment 8 design table, and community and waterfront choices change the city artwork. Save-code validation rejects malformed or out-of-bounds data, and compressed input is size-limited. Version 2 portable codes are migrated when loaded. Home furnishing and the set of interior layouts are still small. Separate persistent vehicle slots, deeper relationship arcs, a backend account service, and a full authored soundtrack remain future work.
 
 City artwork is drawn at runtime in Canvas and CSS; Google Fonts are an optional network-loaded enhancement. The game remains playable without the font service.
